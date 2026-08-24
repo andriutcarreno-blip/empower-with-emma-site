@@ -116,11 +116,11 @@ a:focus-visible, button:focus-visible, .btn:focus-visible{
   flex-shrink: 0;
 }
 .logo-img{
-  height: 44px;
+  height: 64px;
   width: auto;
 }
 .logo-footer .logo-img{
-  height: 44px;
+  height: 60px;
   filter: brightness(0) invert(1) opacity(0.9);
 }
 .logo-text{
