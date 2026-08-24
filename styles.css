@@ -493,3 +493,34 @@ footer a:hover{ color: var(--oat); }
   font-family: var(--sans);
 }
 .split-strip::before, .split-strip::after{ content:''; flex:1; height:1px; background: var(--border); }
+
+/* ---------- room option / direct checkout cards ---------- */
+.room-option{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  flex-wrap:wrap;
+  background: var(--oat);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px 28px;
+  margin-bottom: 16px;
+}
+.room-option-info h3{ font-size:20px; margin-bottom:10px; }
+.room-price-row{
+  display:flex;
+  justify-content:space-between;
+  gap:24px;
+  max-width:280px;
+  font-size:14px;
+  color: var(--taupe);
+  margin:0 0 4px 0;
+  font-family: var(--body);
+}
+.room-price-row strong{ color: var(--brown); font-weight:600; }
+.room-book-btn{ flex-shrink:0; }
+@media (max-width:600px){
+  .room-option{ flex-direction:column; align-items:stretch; text-align:left; }
+  .room-book-btn{ width:100%; text-align:center; }
+}
