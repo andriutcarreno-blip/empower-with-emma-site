@@ -530,4 +530,4 @@ footer a:hover{ color: var(--oat); }
 }
 
 /* keep anchor targets clear of the sticky header */
-#workshop, #rest-reconnect, #retreats, #hikes, #events{ scroll-margin-top: 110px; }
+#masterclass, #workshop, #rest-reconnect, #retreats, #hikes, #events{ scroll-margin-top: 110px; }
