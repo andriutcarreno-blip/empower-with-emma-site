@@ -17,7 +17,13 @@
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="retreats-events.html" class="active">Retreats &amp; Events</a></li>
+      <li class="has-sub">
+        <a href="retreats-events.html" class="active">Retreats &amp; Events</a>
+        <div class="sub-menu">
+          <a href="retreats-events.html#workshop">Vision Board Workshop</a>
+          <a href="retreats-events.html#rest-reconnect">Rest &amp; Reconnect Retreat</a>
+        </div>
+      </li>
       <li class="has-sub">
         <a href="work-with-me.html">Work With Me</a>
         <div class="sub-menu">
@@ -43,8 +49,55 @@
 <!-- RETREATS -->
 <section id="retreats" class="section-tight">
   <div class="container">
-    <div class="split-strip"><span>Retreats</span></div>
-    <div class="two-col" style="margin-bottom:50px;">
+    <div class="split-strip"><span>Retreats &amp; Workshops</span></div>
+
+    <!-- VISION BOARD WORKSHOP (9 January, before the retreat) -->
+    <div id="workshop" class="two-col" style="margin-bottom:50px;">
+      <div class="photo no-tint" style="aspect-ratio:3/2;">
+        <img src="images/workshop-flyer.jpg" alt="The Year You Want to Create, Vision Board and Goal Setting Workshop, Saturday 9th January 2027, Bective Mill" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">Vision Board &amp; Goal Setting Workshop</span>
+        <h2>The Year You Want to Create</h2>
+        <p style="color:var(--taupe); font-size:17px;">What would you love to make more room for in 2027? Join me at Bective Mill for a creative morning where you'll learn how to set goals that feel meaningful to you and take the first steps towards bringing them into your life.</p>
+        <p style="color:var(--taupe); font-size:17px;">This workshop starts with 2 hours of guided goal setting, vision boarding and meditation. We'll begin by reflecting on what you want more of, why it matters to you and what a realistic first step might look like. Then you'll choose images and words that bring those goals to life and create a vision board you can take home. We'll close the creative part of the morning with a guided intentional meditation, giving you time to picture how you want to feel and how those intentions could show up in your everyday life.</p>
+        <p style="color:var(--taupe); font-size:17px;">Finish the morning in the Hot Box Sauna, with tea and treats.</p>
+        <ul class="detail-list">
+          <li><strong>Where</strong> Bective Mill, Navan, Co. Meath</li>
+          <li><strong>When</strong> Saturday 9th January 2027, 10am to 1pm</li>
+          <li><strong>Price</strong> €65</li>
+        </ul>
+        <a href="https://buy.stripe.com/14A6oG5Mleq77UxdRV7kc03" class="btn btn-primary">BOOK YOUR PLACE</a>
+      </div>
+    </div>
+
+    <!-- WORKSHOP HIGHLIGHTS -->
+    <div class="narrow" style="margin-bottom:70px;">
+      <div class="section-head" style="margin-bottom:30px;">
+        <span class="eyebrow">Workshop Highlights</span>
+      </div>
+      <ul class="detail-list" style="flex-direction:column;">
+        <li style="flex-direction:column; align-items:flex-start; gap:4px;">
+          <strong style="min-width:auto; text-transform:none; font-size:16px; letter-spacing:0; color:var(--brown); font-weight:600;">Learn How to Set Meaningful Goals</strong>
+          <span style="color:var(--taupe); font-size:15px;">Get clear on what matters to you and leave with a practical first step you can take in everyday life.</span>
+        </li>
+        <li style="flex-direction:column; align-items:flex-start; gap:4px;">
+          <strong style="min-width:auto; text-transform:none; font-size:16px; letter-spacing:0; color:var(--brown); font-weight:600;">Create Your Own Vision Board</strong>
+          <span style="color:var(--taupe); font-size:15px;">Bring your goals to life with images and words that mean something to you. All materials will be provided and your finished board is yours to take home.</span>
+        </li>
+        <li style="flex-direction:column; align-items:flex-start; gap:4px;">
+          <strong style="min-width:auto; text-transform:none; font-size:16px; letter-spacing:0; color:var(--brown); font-weight:600;">Guided Meditation &amp; Intention Setting</strong>
+          <span style="color:var(--taupe); font-size:15px;">Take a quiet moment to set your intentions for the year ahead and picture how you'd like them to show up in your everyday life.</span>
+        </li>
+        <li style="flex-direction:column; align-items:flex-start; gap:4px; border-bottom:none;">
+          <strong style="min-width:auto; text-transform:none; font-size:16px; letter-spacing:0; color:var(--brown); font-weight:600;">One Hour Sauna, Tea &amp; Treats</strong>
+          <span style="color:var(--taupe); font-size:15px;">Round off the morning with something to sip, something to snack on and an hour to unwind in the sauna.</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- REST & RECONNECT RETREAT -->
+    <div id="rest-reconnect" class="two-col" style="margin-bottom:50px;">
       <div class="photo no-tint" style="aspect-ratio:1122/1402;">
         <img src="images/retreat-flyer.jpg" alt="January Reset Retreat, Powerscourt Springs, 22nd to 24th January 2027" loading="lazy">
       </div>
@@ -137,23 +190,6 @@
     <div class="narrow center" style="margin-bottom:50px;">
       <p class="quote">"I went on my own not knowing a single person. By the second morning it felt like a group of old friends."</p>
       <p class="quote-attr">Retreat guest</p>
-    </div>
-
-    <!-- CAMINO 2027 -->
-    <div class="two-col">
-      <div>
-        <h2>Camino 2027</h2>
-        <p style="color:var(--taupe); font-size:17px;">In October 2026, Emma walked the final 115km of the French Way of the Camino de Santiago with UWalk, from Sarria to Santiago de Compostela. That trip is now sold out, so the next one is already on the horizon.</p>
-        <p style="color:var(--taupe); font-size:17px;">Join the mailing list to be the first to know when Camino 2027 dates and booking open.</p>
-        <form style="display:flex; gap:10px; margin:20px 0; flex-wrap:wrap;">
-          <input type="email" placeholder="Your email" required style="flex:1; min-width:220px; padding:13px 18px; border-radius:100px; border:1px solid var(--border); background:var(--oat); font-family:var(--body); font-size:14px;">
-          <button type="submit" class="btn btn-primary">Join the Camino 2027 mailing list</button>
-        </form>
-        <a href="https://uwalk.ie/camino-walking-holidays/walk-the-french-camino-with-emma-kehoe-2026/" target="_blank" rel="noopener" class="card-link">See the 2026 trip details →</a>
-      </div>
-      <div class="photo p3" style="aspect-ratio:4/3;">
-        <img src="images/camino-waymarker.jpg" alt="Emma at a Camino de Santiago waymarker" loading="lazy">
-      </div>
     </div>
   </div>
 </section>

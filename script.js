@@ -9,17 +9,28 @@ if (toggle && navLinks) {
     document.body.style.overflow = open ? 'hidden' : '';
   });
 
-  // On mobile, tapping "Work With Me" toggles its dropdown instead of navigating away
-  const hasSub = document.querySelector('.has-sub');
-  if (hasSub) {
+  // On mobile, the first tap on a menu item with a dropdown opens it,
+  // and a second tap on the same item goes to the page.
+  document.querySelectorAll('.has-sub').forEach((hasSub) => {
     const trigger = hasSub.querySelector(':scope > a');
     trigger.addEventListener('click', (e) => {
-      if (window.innerWidth <= 860) {
+      if (window.innerWidth <= 860 && !hasSub.classList.contains('open')) {
         e.preventDefault();
-        hasSub.classList.toggle('open');
+        document.querySelectorAll('.has-sub.open').forEach((o) => o.classList.remove('open'));
+        hasSub.classList.add('open');
       }
     });
-  }
+  });
+
+  // Close the mobile menu when a dropdown link is tapped (e.g. jumping to a section on the same page)
+  document.querySelectorAll('.sub-menu a').forEach((link) => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded', false);
+      toggle.textContent = 'Menu';
+      document.body.style.overflow = '';
+    });
+  });
 }
 
 // Contact form — no backend wired up, just a friendly confirmation
